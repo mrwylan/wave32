@@ -1,0 +1,22 @@
+# Static Web Server (SWS) configuration for Wave32
+# https://static-web-server.net/configuration/config-file/
+
+[general]
+host = "0.0.0.0"
+port = 8080
+root = "/home/sws/public"
+
+# Compression (Gzip, Brotli, Zstd)
+compression = true
+compression-static = false
+
+# Caching & security headers
+cache-control-headers = true
+security-headers = true
+
+# SPA client-side routing fallback (serves index.html for routes, 404 for missing assets)
+page-fallback = "/home/sws/public/index.html"
+
+# Built-in /health endpoint for Docker & Kubernetes probes
+health = true
+log-level = "warn"
