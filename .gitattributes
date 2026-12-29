@@ -1,0 +1,16 @@
+# Normalize all text files to LF across platforms
+* text=auto eol=lf
+
+# Keep Windows batch/PowerShell scripts CRLF if ever added
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Protect binary image, icon, audio, and archive assets
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wav binary
+*.zip binary

@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Dark metallic OLED squircle chassis -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#222b3a" />
+      <stop offset="35%" stop-color="#141b26" />
+      <stop offset="100%" stop-color="#0b0f17" />
+    </linearGradient>
+
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c708a" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#2c3749" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#475870" stop-opacity="0.65" />
+    </linearGradient>
+
+    <!-- Ambient OLED phosphor backglows -->
+    <radialGradient id="cyanAura" cx="0.5" cy="0.33" r="0.42">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orangeAura" cx="0.5" cy="0.74" r="0.42">
+      <stop offset="0%" stop-color="#ff641a" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#ff5b1f" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ff5b1f" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Translucent 3D wavetable curtain gradient -->
+    <linearGradient id="curtainGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f2ff" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#6c5ce7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ff6b1a" stop-opacity="0.26" />
+    </linearGradient>
+
+    <!-- Orange bottom wave gradient -->
+    <linearGradient id="orangeStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9b3d" />
+      <stop offset="50%" stop-color="#ff6a1a" />
+      <stop offset="100%" stop-color="#ff7a29" />
+    </linearGradient>
+
+    <!-- Cyan top wave gradient -->
+    <linearGradient id="cyanStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14e8ff" />
+      <stop offset="50%" stop-color="#68fbff" />
+      <stop offset="100%" stop-color="#14e8ff" />
+    </linearGradient>
+
+    <!-- Crisp OLED Glow Filters -->
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowSoft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowOrange" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="squircleClip">
+      <rect x="16" y="16" width="480" height="480" rx="112" ry="112" />
+    </clipPath>
+  </defs>
+
+  <!-- Chassis Background -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="16" y="16" width="480" height="480" fill="url(#bgGrad)" />
+    <rect x="16" y="16" width="480" height="480" fill="url(#cyanAura)" />
+    <rect x="16" y="16" width="480" height="480" fill="url(#orangeAura)" />
+
+    <!-- Subtle OLED oscilloscope grid -->
+    <g stroke="#7da3cc" stroke-opacity="0.09" stroke-width="1.2">
+      <line x1="16" y1="136" x2="496" y2="136" />
+      <line x1="16" y1="256" x2="496" y2="256" />
+      <line x1="16" y1="376" x2="496" y2="376" />
+      <line x1="136" y1="16" x2="136" y2="496" />
+      <line x1="256" y1="16" x2="256" y2="496" />
+      <line x1="376" y1="16" x2="376" y2="496" />
+    </g>
+
+    <!-- Translucent 3D Morph Curtain connecting Layer 1 to Layer 6 -->
+    <path
+      d="M 86 218
+         C 100 162, 114 114, 134 114
+         C 158 114, 178 238, 200 238
+         C 222 238, 236 114, 256 114
+         C 276 114, 290 238, 312 238
+         C 334 238, 354 114, 378 114
+         C 398 114, 412 162, 426 218
+         L 446 276 L 414 276 L 398 318 L 382 318 L 370 364 L 354 364 L 344 410
+         L 304 410 L 294 344 L 274 344 L 266 286 L 246 286 L 238 344 L 218 344
+         L 208 410 L 168 410 L 158 364 L 142 364 L 130 318 L 114 318 L 98 276 L 66 276 Z"
+      fill="url(#curtainGrad)"
+    />
+
+    <!-- LAYER 6 (Bottom): Bold Quantized/Stepped Digital Orange W -->
+    <path
+      d="M 64 276
+         L 100 276 L 100 296 L 118 296 L 118 326 L 136 326 L 136 364 L 156 364 L 156 412
+         L 204 412 L 204 366 L 222 366 L 222 320 L 240 320 L 240 286 L 272 286
+         L 272 320 L 290 320 L 290 366 L 308 366 L 308 412
+         L 356 412 L 356 364 L 376 364 L 376 326 L 394 326 L 394 296 L 412 296 L 412 276 L 448 276"
+      fill="none"
+      stroke="url(#orangeStroke)"
+      stroke-width="10.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#glowOrange)"
+    />
+
+    <!-- LAYER 5: Coral / Warm Amber Stepped Transition -->
+    <path
+      d="M 74 260
+         L 108 260 L 122 294 L 136 294 L 150 338 L 166 376 L 204 376
+         L 218 332 L 234 290 L 246 254 L 266 254 L 278 290 L 294 332 L 308 376
+         L 346 376 L 362 338 L 376 294 L 390 294 L 404 260 L 438 260"
+      fill="none"
+      stroke="#e06f4e"
+      stroke-width="7.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      opacity="0.92"
+    />
+
+    <!-- LAYER 4: Electric Violet / Purple Mid-Morph -->
+    <path
+      d="M 80 246
+         C 96 226, 110 210, 124 210
+         L 146 266 L 168 338 L 202 338 L 226 268 L 246 216 L 266 216
+         L 286 268 L 310 338 L 344 338 L 366 266 L 388 210
+         C 402 210, 416 226, 432 246"
+      fill="none"
+      stroke="#8c5cf6"
+      stroke-width="6.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#glowSoft)"
+    />
+
+    <!-- LAYER 3: Indigo / Periwinkle Smooth-Angular Hybrid -->
+    <path
+      d="M 84 234
+         C 98 192, 114 176, 130 176
+         C 150 176, 174 304, 198 304
+         C 220 304, 236 180, 256 180
+         C 276 180, 292 304, 314 304
+         C 338 304, 362 176, 382 176
+         C 398 176, 414 192, 428 234"
+      fill="none"
+      stroke="#4b83ff"
+      stroke-width="6.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- LAYER 2: Electric Sky Cyan Smooth Sine -->
+    <path
+      d="M 88 222
+         C 102 176, 116 146, 134 146
+         C 156 146, 176 270, 199 270
+         C 222 270, 236 146, 256 146
+         C 276 146, 290 270, 313 270
+         C 336 270, 356 146, 378 146
+         C 396 146, 410 176, 424 222"
+      fill="none"
+      stroke="#14c5ff"
+      stroke-width="7.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#glowSoft)"
+    />
+
+    <!-- LAYER 1 (Top): Pure Luminous OLED Cyan Sine W -->
+    <path
+      d="M 90 212
+         C 104 162, 118 114, 136 114
+         C 158 114, 176 236, 200 236
+         C 222 236, 236 114, 256 114
+         C 276 114, 290 236, 312 236
+         C 336 236, 354 114, 376 114
+         C 394 114, 408 162, 422 212"
+      fill="none"
+      stroke="url(#cyanStroke)"
+      stroke-width="9.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#glowCyan)"
+    />
+
+    <!-- Soft radial shadow halo behind 32 badge (no harsh box edges) -->
+    <ellipse
+      cx="388"
+      cy="394"
+      rx="72"
+      ry="48"
+      fill="#0b1019"
+      fill-opacity="0.72"
+      filter="url(#glowOrange)"
+    />
+
+    <!-- Geometric Vector "32" Badge (font-independent, ultra crisp) -->
+    <g filter="url(#glowCyan)">
+      <!-- Digit "3" -->
+      <path
+        d="M 336 364
+           L 372 364
+           C 380 364, 385 369, 385 376
+           L 385 379
+           C 385 386, 380 390, 373 391
+           C 381 392, 386 397, 386 404
+           L 386 407
+           C 386 415, 380 420, 372 420
+           L 336 420"
+        fill="none"
+        stroke="#22f4ff"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <line
+        x1="348"
+        y1="391"
+        x2="372"
+        y2="391"
+        stroke="#22f4ff"
+        stroke-width="10.5"
+        stroke-linecap="round"
+      />
+
+      <!-- Digit "2" -->
+      <path
+        d="M 404 374
+           C 404 367, 409 364, 417 364
+           L 432 364
+           C 440 364, 445 369, 445 376
+           L 445 380
+           C 445 386, 441 390, 434 392
+           L 415 398
+           C 408 400, 404 405, 404 411
+           L 404 420
+           L 446 420"
+        fill="none"
+        stroke="#22f4ff"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </g>
+
+    <!-- MicroFreak Orange accent underline bar beneath 32 -->
+    <rect
+      x="332"
+      y="432"
+      width="118"
+      height="7"
+      rx="3.5"
+      fill="#ff6a1a"
+      filter="url(#glowOrange)"
+    />
+  </g>
+
+  <!-- Crisp Squircle Outer Hardware Bezel -->
+  <rect
+    x="16"
+    y="16"
+    width="480"
+    height="480"
+    rx="112"
+    ry="112"
+    fill="none"
+    stroke="url(#rimGrad)"
+    stroke-width="4"
+  />
+</svg>

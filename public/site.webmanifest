@@ -1,0 +1,23 @@
+{
+  "name": "Wave32 — Unofficial Wavetable Editor for MicroFreak",
+  "short_name": "Wave32",
+  "description": "Zero-backend 32x2048 wavetable synthesizer lab and 16-slot bank manager compatible with Arturia MicroFreak.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
