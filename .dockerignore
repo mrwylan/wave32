@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.gitattributes
+node_modules
+dist
+coverage
+.vitest
+assets
+scripts
+*.md
+*.log
+.env*
+.vscode
+.idea

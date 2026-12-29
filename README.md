@@ -49,7 +49,7 @@ Every wavetable is locked to the exact hardware geometry so imports never suffer
 
 ## Quick Start
 
-Requires **Node.js 20+**.
+Requires **Node.js 26 LTS** (or Node.js 20+).
 
 ```bash
 # Install dependencies
@@ -63,6 +63,21 @@ npm test
 
 # Type-check and build production bundle
 npm run build
+```
+
+### Run via Docker (`linux/amd64` & `linux/arm64`)
+
+Prebuilt multi-architecture images are published automatically to GitHub Container Registry on `main` and SemVer release tags (`v*.*.*`):
+
+```bash
+docker run --rm -p 8080:8080 ghcr.io/mrwylan/wave32:latest
+```
+
+Then open **http://localhost:8080** in your browser. To trigger a tagged release and multi-arch image build:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
 ```
 
 ---
